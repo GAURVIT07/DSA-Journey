@@ -1,0 +1,23 @@
+# Compiled C++ files
+*.o
+*.out
+*.exe
+*.obj
+*.dSYM/
+
+# Compiled executables
+Patterns
+
+# Build directories
+build/
+bin/
+
+# macOS system files
+.DS_Store
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
