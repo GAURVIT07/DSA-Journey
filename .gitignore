@@ -21,3 +21,10 @@ bin/
 # Temporary files
 *.tmp
 *.log
+
+# Compiled executables
+/02-STL/STL
+/03-Basic_Maths/Basic_Maths
+
+# Code Runner temporary files
+tempCodeRunnerFile*

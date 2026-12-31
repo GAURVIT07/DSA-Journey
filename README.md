@@ -17,9 +17,12 @@ following Striver's A2Z DSA Sheet.
 | C++ Fundamentals | Completed |
 | Pattern Programming (22/22) | Completed |
 | Standard Template Library (7 Practice Programs) | Completed |
-| Basic Mathematics | Upcoming |
-| Recursion | Upcoming |
-| Hashing | Upcoming |
+| Time and Space Complexity | Completed |
+| Basic Mathematics (13/13) | Completed |
+| Basic Arrays | Upcoming |
+| Basic Hashing | Upcoming |
+| Basic Strings | Upcoming |
+| Basic Recursion | Upcoming |
 | Sorting | Upcoming |
 | Arrays | Upcoming |
 
