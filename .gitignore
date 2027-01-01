@@ -25,6 +25,8 @@ bin/
 # Compiled executables
 /02-STL/STL
 /03-Basic_Maths/Basic_Maths
+/04-Basic_Arrays/Basic_Arrays
+/05-Basic_Hashing/Basic_Hashing
 
 # Code Runner temporary files
 tempCodeRunnerFile*

@@ -13,30 +13,35 @@ following Striver's A2Z DSA Sheet.
 ## Progress
 
 | Topic | Status |
-| --- | --- |
+|---|---|
 | C++ Fundamentals | Completed |
 | Pattern Programming (22/22) | Completed |
-| Standard Template Library (7 Practice Programs) | Completed |
+| STL (7 Practice Programs) | Completed |
 | Time and Space Complexity | Completed |
 | Basic Mathematics (13/13) | Completed |
-| Basic Arrays | Upcoming |
-| Basic Hashing | Upcoming |
+| Basic Arrays (4/4) | Completed |
+| Basic Hashing (3/3) | Completed |
 | Basic Strings | Upcoming |
 | Basic Recursion | Upcoming |
 | Sorting | Upcoming |
 | Arrays | Upcoming |
 
+
 ## Repository Structure
 
-```text
-DSA/
+DSA-Journey/
 ├── 01-Patterns/
 │   └── Patterns.cpp
 ├── 02-STL/
 │   └── STL.cpp
-├── README.md
-└── .gitignore
-```
+├── 03-Basic_Maths/
+│   └── Basic_Maths.cpp
+├── 04-Basic_Arrays/
+│   └── Basic_Arrays.cpp
+├── 05-Basic_Hashing/
+│   └── Basic_Hashing.cpp
+├── .gitignore
+└── README.md
 
 ## Tools and Technologies
 
